@@ -59,7 +59,7 @@ python3 -m http.server 8000
 
 ### 배포 후 꼭 바꿀 것
 
-현재 배포 주소는 `https://kimddodi.github.io/money-welfare-calc/` 입니다. `index.html`(canonical·`og:url`·JSON-LD `url`)·`robots.txt`·`sitemap.xml`에는 이 주소가 반영되어 있습니다.
+현재 배포 주소는 `https://kimddodi.github.io/Money/` 입니다. `index.html`(canonical·`og:url`·JSON-LD `url`)·`robots.txt`·`sitemap.xml`에는 이 주소가 반영되어 있습니다.
 
 - 모달(서비스 안내·개인정보처리방침)의 운영자 연락처 이메일 — `index.html`의 `<!-- 배포 전 운영자 연락처 이메일을 여기에 추가하세요 -->` 위치
 - 사이트 도메인이 정해지면 [Google Search Console](https://search.google.com/search-console)에 등록하고 `sitemap.xml`을 제출하면 색인에 도움이 됩니다.
