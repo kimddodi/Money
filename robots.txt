@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# GitHub Pages 사이트맵
+Sitemap: https://kimddodi.github.io/money-welfare-calc/sitemap.xml
